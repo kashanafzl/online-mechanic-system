@@ -1,0 +1,182 @@
+:root {
+  --bluecolor: #007bff;
+}
+
+/* Container */
+.client-container {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: auto;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Heading */
+.title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 40px;
+  color: #222;
+  position: relative;
+  animation: slideDown 0.7s ease-in-out;
+}
+
+.title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: var(--bluecolor);
+  margin: 10px auto 0;
+  border-radius: 2px;
+  animation: expandLine 1s ease;
+}
+
+/* Category Buttons */
+.category-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.category-list button {
+  padding: 10px 20px;
+  background-color: #eee;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.category-list button:hover,
+.category-list .active {
+  background-color: var(--bluecolor);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Grid Layout */
+.mechanic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  animation: fadeInUp 1s ease;
+}
+
+/* Card Design */
+.mechanic-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s ease-in-out;
+  animation: popIn 0.5s ease forwards;
+}
+
+.mechanic-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Image */
+.mechanic-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 14px;
+  border: 3px solid #eee;
+}
+
+/* Text */
+.mechanic-card h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.mechanic-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.mechanic-card .rating {
+  font-size: 18px;
+  color: #f5b301;
+  margin-top: 8px;
+}
+
+/* Button */
+.view-btn {
+  margin-top: 12px;
+  padding: 8px 20px;
+  background-color: var(--bluecolor);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Responsive Fix */
+@media (max-width: 768px) {
+  .title {
+    font-size: 26px;
+  }
+
+  .category-list button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .mechanic-card img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .mechanic-card p {
+    font-size: 13px;
+  }
+
+  .view-btn {
+    font-size: 13px;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes expandLine {
+  from { width: 0; }
+  to { width: 60px; }
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.95); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}

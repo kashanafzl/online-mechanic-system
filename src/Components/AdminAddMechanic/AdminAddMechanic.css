@@ -1,0 +1,54 @@
+.admin-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+
+.admin-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.admin-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.admin-form button {
+  grid-column: span 2;
+  padding: 12px;
+  background: #1d4ed8;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.mechanic-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.mechanic-card {
+  flex: 1 1 200px;
+  background: #f8f8f8;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.mechanic-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}

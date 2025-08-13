@@ -1,0 +1,63 @@
+.case-record-container {
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.case-record-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.no-cases {
+  text-align: center;
+  color: #777;
+}
+
+.case-record-list {
+  display: grid;
+  gap: 20px;
+}
+
+.record-card {
+  background-color: #fff;
+  padding: 20px;
+  border-left: 5px solid #007bff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+}
+
+.record-client-name {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.record-info p {
+  margin: 5px 0;
+  color: #444;
+}
+
+.status-tag {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.status-tag.accepted {
+  background-color: #28a745;
+  color: white;
+}
+
+.status-tag.pending {
+  background-color: #ffc107;
+  color: black;
+}
+
+.status-tag.declined {
+  background-color: #dc3545;
+  color: white;
+}

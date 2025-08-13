@@ -1,0 +1,118 @@
+.footer-container {
+  width: 100%;
+}
+
+.bgfooterdiv {
+  position: relative;
+  background-image: url('../../../Asserts/Img/car1.jpeg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(27, 44, 94, 0.7);
+  z-index: 1;
+}
+
+/* Logo */
+.footer-logo {
+  width: 30px;
+  margin-bottom: 2rem;
+  z-index: 2;
+  position: relative;
+}
+
+/* Main Content */
+.mainfooterdiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+  max-width: 1100px;
+  width: 100%;
+  z-index: 2;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.footer-location,
+.footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.footer-location h3,
+.footer-contact h4,
+.footer-contact p {
+  margin: 0;
+}
+
+.footer-contact p {
+  color: #D2AB2D;
+  font-size: 1.3rem;
+}
+
+.footer-button {
+  border: 2px solid #D2AB2D;
+  background: transparent;
+  color: #D2AB2D;
+  padding: 0.9rem 1.8rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.footer-button:hover {
+  background-color: #D2AB2D;
+  color: #fff;
+}
+
+.location-icon {
+  width: 40px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  color: #ccc;
+  z-index: 2;
+  position: relative;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mainfooterdiv {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .footer-logo {
+    width: 110px;
+  }
+
+  .footer-contact p {
+    font-size: 1.1rem;
+  }
+
+  .footer-button {
+    padding: 0.7rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
